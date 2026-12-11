@@ -2,8 +2,8 @@
 <img src="https://i.postimg.cc/6qn9W8pd/Untitled182-20261011130159.png" alt="Header"width="900" height="150">
 <p align="center">
   
-  [![Untitled178-20260926182227.png](https://i.postimg.cc/Jzzkn1gV/Untitled178-20260926182227.png)](https://postimg.cc/JGSnYWMP)
-
+  [![Untitled178-20260926182227.png](https://i.postimg.cc/0yN2cjxk/Untitled178-20260926182227.png)](https://postimg.cc/JG9Lh1Gv)
+  
 <p align="center">
 <img src="https://i.postimg.cc/mgMqBJmV/Tumblr-l-70873198719889.gif" alt="Gif"width="100" height="50">
 <p align="left">
